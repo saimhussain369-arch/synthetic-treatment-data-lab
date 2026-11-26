@@ -1,0 +1,33 @@
+"region","substance","ethnicity","Freq","status","release"
+"North East","Alcohol","Asian",18,"ok",20
+"North West","Alcohol","Asian",49,"ok",50
+"North East","Alcohol & non-opiate","Asian",7,"SUPPRESS (<10)",NA
+"North West","Alcohol & non-opiate","Asian",25,"ok",25
+"North East","Non-opiate","Asian",8,"SUPPRESS (<10)",NA
+"North West","Non-opiate","Asian",29,"ok",30
+"North East","Opiate","Asian",44,"ok",45
+"North West","Opiate","Asian",89,"ok",90
+"North East","Alcohol","Black",13,"ok",15
+"North West","Alcohol","Black",30,"ok",30
+"North East","Alcohol & non-opiate","Black",7,"SUPPRESS (<10)",NA
+"North West","Alcohol & non-opiate","Black",22,"ok",20
+"North East","Non-opiate","Black",5,"SUPPRESS (<10)",NA
+"North West","Non-opiate","Black",19,"ok",20
+"North East","Opiate","Black",22,"ok",20
+"North West","Opiate","Black",71,"ok",70
+"North East","Alcohol","Mixed",9,"SUPPRESS (<10)",NA
+"North West","Alcohol","Mixed",26,"ok",25
+"North East","Alcohol & non-opiate","Mixed",6,"SUPPRESS (<10)",NA
+"North West","Alcohol & non-opiate","Mixed",9,"SUPPRESS (<10)",NA
+"North East","Non-opiate","Mixed",3,"SUPPRESS (<10)",NA
+"North West","Non-opiate","Mixed",20,"ok",20
+"North East","Opiate","Mixed",20,"ok",20
+"North West","Opiate","Mixed",44,"ok",45
+"North East","Alcohol","Other",3,"SUPPRESS (<10)",NA
+"North West","Alcohol","Other",14,"ok",15
+"North East","Alcohol & non-opiate","Other",5,"SUPPRESS (<10)",NA
+"North West","Alcohol & non-opiate","Other",4,"SUPPRESS (<10)",NA
+"North East","Non-opiate","Other",7,"SUPPRESS (<10)",NA
+"North West","Non-opiate","Other",2,"SUPPRESS (<10)",NA
+"North East","Opiate","Other",20,"ok",20
+"North West","Opiate","Other",35,"ok",35

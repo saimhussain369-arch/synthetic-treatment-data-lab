@@ -1,0 +1,15 @@
+"term","reference","synthetic","ci_overlap"
+"(Intercept)",0.389,0.294,0.64
+"substanceAlcohol & non-opiate",-0.899,-0.842,0.72
+"substanceNon-opiate",-0.91,-0.88,0.85
+"substanceOpiate",-1.631,-1.574,0.63
+"age_band25-34",0.069,0.045,0.9
+"age_band35-44",0.074,0.049,0.9
+"age_band45-54",0.038,0.014,0.91
+"age_band55+",0.437,0.42,0.94
+"waiting_days",-0.042,-0.03,0
+"housing_need",-0.612,-0.485,0.33
+"referralGP",0.231,0.298,0.71
+"referralHospital",0.184,0.223,0.83
+"referralOther",0.26,0.307,0.76
+"referralSelf",0.264,0.28,0.91

@@ -1,0 +1,25 @@
+Reference rows: 20000  completion rate: 0.364 
+Synthetic rows: 20000 
+Total variation distance (0 = identical):
+ age_band       sex ethnicity    region substance  referral 
+   0.0047    0.0007    0.0040    0.0084    0.0055    0.0052 
+                          term reference synthetic ci_overlap
+                   (Intercept)     0.389     0.429       0.85
+ substanceAlcohol & non-opiate    -0.899    -0.898       0.99
+           substanceNon-opiate    -0.910    -0.898       0.94
+               substanceOpiate    -1.631    -1.568       0.58
+                 age_band25-34     0.069     0.036       0.86
+                 age_band35-44     0.074     0.024       0.80
+                 age_band45-54     0.038    -0.001       0.85
+                   age_band55+     0.437     0.054       0.00
+                  waiting_days    -0.042     0.002       0.00
+                  housing_need    -0.612    -0.644       0.83
+                    referralGP     0.231     0.060       0.26
+              referralHospital     0.184    -0.049       0.02
+                 referralOther     0.260     0.003       0.00
+                  referralSelf     0.264     0.018       0.00
+Reference records unique on quasi-identifiers: 1358 
+Synthetic rows matching a unique reference record: 1082 
+Synthetic rows identical to a reference row on ALL fields: 1129 of 20000 
+Requested table cells: 32 | to suppress: 13 
+Decision: REVISE - merge categories or suppress before publication 
